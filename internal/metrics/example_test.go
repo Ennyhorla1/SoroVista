@@ -1,15 +1,12 @@
-package metrics_test
+package metrics
 
 import (
 	"fmt"
-
-	"github.com/sorotrail/sorovista/internal/metrics"
 )
 
 func ExampleNew() {
-	m := metrics.New()
-	m.RecordEvents(42)
-	fmt.Println("metrics created")
+	m := New()
+	fmt.Println(m != nil)
 	// Output:
-	// metrics created
+	// true
 }

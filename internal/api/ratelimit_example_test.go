@@ -1,17 +1,11 @@
-package api_test
+package api
 
 import (
 	"fmt"
-
-	"github.com/sorotrail/sorovista/internal/api"
 )
 
 func ExampleNewRateLimiter() {
-	limiter := api.NewRateLimiter(api.RateLimitConfig{
-		RPS:   10,
-		Burst: 5,
-	})
-
+	limiter := NewRateLimiter(10)
 	fmt.Println(limiter != nil)
 	// Output:
 	// true

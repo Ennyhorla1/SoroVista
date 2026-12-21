@@ -8,7 +8,7 @@ import (
 )
 
 func ExampleEventName() {
-	topics := json.RawMessage(`[{"symbol":"transfer"},{"address":"GABC"}]`)
+	var topics json.RawMessage = []byte(`[{"symbol":"transfer"}]`)
 	name := decode.EventName(topics)
 	fmt.Println(name)
 	// Output:
