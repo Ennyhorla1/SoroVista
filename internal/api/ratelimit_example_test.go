@@ -5,7 +5,7 @@ import (
 )
 
 func ExampleNewRateLimiter() {
-	limiter := NewRateLimiter(10)
+	limiter := NewRateLimiter(RateLimitConfig{})
 	fmt.Println(limiter != nil)
 	// Output:
 	// true
